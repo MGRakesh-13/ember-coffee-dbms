@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Log in · Ember Coffee</title>
+<link rel="icon" href="/assets/mark.svg"><link rel="stylesheet" href="/login.css"><script defer src="/login.js"></script>
+</head><body>
+<main>
+<section><div class="brand"><img src="/assets/mark.svg" alt="">Ember Coffee</div>
+<h1>Welcome<br>to Ember</h1>
+<p>From the first order to the last cup.</p></section>
+<form>
+<h2>Staff login</h2><p id="hint">Checking staff access…</p>
+<label for="username">Username</label>
+<input id="username" name="username" required maxlength="80" autocomplete="username" spellcheck="false">
+<label for="password">Password</label>
+<div class="password"><input id="password" name="password" type="password" required autocomplete="current-password"><button type="button" id="show">Show</button></div>
+<label for="destination">Open after login</label>
+<select id="destination"><option value="/admin.html">Dashboard</option><option value="/pos.html">Point of sale</option><option value="/admin.html#employees">Employees</option><option value="/admin.html#orders">Orders</option><option value="/admin.html#inventory">Inventory</option></select>
+<p id="error" role="alert"></p>
+<button type="submit" disabled>Log in <span aria-hidden="true">→</span></button>
+<small><a href="/">← Back to the coffee shop</a></small>
+</form></main></body></html>

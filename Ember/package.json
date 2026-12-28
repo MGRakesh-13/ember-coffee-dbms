@@ -1,0 +1,1 @@
+{"name":"ember-coffee","private":true,"version":"1.0.0","scripts":{"start":"node server.js","test":"node --test"},"engines":{"node":"24.x"},"dependencies":{"@libsql/client":"^0.18.0","@vercel/blob":"^3.0.0","express":"^5.2.1"}}

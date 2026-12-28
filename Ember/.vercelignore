@@ -1,0 +1,7 @@
+data/
+test/
+node_modules/
+*.cmd
+*.md
+study.*
+.env*

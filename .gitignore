@@ -1,0 +1,16 @@
+node_modules/
+data/
+.vercel/
+.env
+.env.*
+*.db
+*.db-*
+*.sqlite*
+*.log
+*.pem
+*.key
+*.pfx
+*staff-access*
+*credentials*
+.DS_Store
+Thumbs.db
